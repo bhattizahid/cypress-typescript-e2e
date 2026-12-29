@@ -18,7 +18,7 @@ jobs:
 
       - uses: actions/setup-node@v4
         with:
-          node-version: "20"
+          node-version: "22"
 
       - name: Install and type-check
         run: |
@@ -26,10 +26,7 @@ jobs:
           npm run typecheck
 
       - name: Run Cypress tests
-        uses: cypress-io/github-action@v6
-        with:
-          install: false
-          browser: chrome
+        run: npm run test:chrome
 
       - name: Upload screenshots of failed tests
         if: failure()

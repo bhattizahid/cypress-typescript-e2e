@@ -14,7 +14,7 @@
   "license": "MIT",
   "devDependencies": {
     "@types/node": "^20.0.0",
-    "cypress": "^14.0.0",
+    "cypress": "^16.7.0",
     "typescript": "^5.4.0"
   }
 }

@@ -1,0 +1,20 @@
+{
+  "name": "cypress-typescript-e2e",
+  "version": "1.0.0",
+  "description": "Cypress end-to-end tests in TypeScript for The Internet practice site",
+  "private": true,
+  "scripts": {
+    "cy:open": "cypress open",
+    "test": "cypress run",
+    "test:chrome": "cypress run --browser chrome",
+    "test:smoke": "cypress run --spec cypress/e2e/login.cy.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "author": "Zahid Nawaz",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "cypress": "^14.0.0",
+    "typescript": "^5.4.0"
+  }
+}
